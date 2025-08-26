@@ -97,20 +97,20 @@ export const PRICING_TIERS: PricingTier[] = [
   {
     name: "Базовый",
     features: "Видеоуроки, чат, доступ навсегда",
-    priceEarly: 5000,
-    priceRegular: 8000,
+    priceEarly: 9990,
+    priceRegular: 14990,
   },
   {
     name: "Продвинутый",
     features: 'Базовый + разборы, бонус-курс "Нейропикс"',
-    priceEarly: 10000,
-    priceRegular: 15000,
+    priceEarly: 14990,
+    priceRegular: 19900,
   },
   {
     name: "VIP",
     features: "Всё из продвинутого + личный разбор, упаковка профиля, 5 индивидуальных созвонов",
-    priceEarly: 20000,
-    priceRegular: 30000,
+    priceEarly: 29990,
+    priceRegular: 39990,
   },
 ];
 
